@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "1092036083432",
+    "project_id": "cartsy-12bc7",
+    "storage_bucket": "cartsy-12bc7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1092036083432:android:0bd7ed4fe7dad59b77535d",
+        "android_client_info": {
+          "package_name": "com.example.cartsy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1092036083432-jummvqlc1g13q53jbjgj1kpvpntdhnfu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.cartsy",
+            "certificate_hash": "06bdabebcdaddf8e07ff5fcb631db63ef195563b"
+          }
+        },
+        {
+          "client_id": "1092036083432-40etqdgnub37usqhijdlmq88f9ck4cok.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7wpkT5D3_CAppy7nBps-9ZWKynJ-TI6U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1092036083432-40etqdgnub37usqhijdlmq88f9ck4cok.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1092036083432-a0ias7t44djscinrct2sgbmg05qoprb2.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.cartsy"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
